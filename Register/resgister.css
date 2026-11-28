@@ -1,6 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
 
 a {
   text-decoration: none;
+  color: #c62828;
 }
 
 .taskbar {
@@ -11,7 +20,7 @@ a {
 .logo {
   display: block;
   color: white;
-  font-size: 22px;
+  font-size: 24px;
   font-weight: bold;
   margin-bottom: 10px;
 }
@@ -29,37 +38,9 @@ a {
   border-radius: 4px;
 }
 
-.container {
-  padding: 40px 30px 90px 30px;
-}
-
-.container h1 {
-  color: #1b5e20;
-  margin-bottom: 15px;
-}
-
-.footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  box-sizing: border-box;
-  background-color: #1b5e20;
-  color: white;
-  text-align: center;
-  padding: 15px;
-}
-
-.form-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 65vh;
-  padding-bottom: 90px;
-}
-
 .form-box {
-  width: 380px;
+  width: 350px;
+  margin: 40px auto;
   background-color: white;
   border: 2px solid #c62828;
   padding: 30px;
@@ -83,10 +64,10 @@ a {
 
 .nut {
   display: block;
-  padding: 12px;
   background-color: #c62828;
   color: white;
   text-align: center;
+  padding: 12px;
 }
 
 .nut:hover {
@@ -96,4 +77,71 @@ a {
 .chuyen-trang {
   text-align: center;
   margin-top: 15px;
+}
+
+.footer {
+  margin-top: auto;
+  background-color: #14471a;
+  color: #dddddd;
+  text-align: center;
+  padding: 35px 30px 0 30px;
+  border-top: 5px solid #f9a825;
+}
+
+.cot-footer {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  text-align: left;
+  margin: 0 15px 25px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cot-rong {
+  width: 260px;
+}
+
+.cot-footer h3 {
+  color: #f9a825;
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #3f7a45;
+}
+
+.cot-footer p {
+  margin: 6px 0;
+}
+
+.cot-footer b {
+  color: white;
+  font-size: 18px;
+}
+
+.cot-footer a {
+  display: block;
+  color: #dddddd;
+  margin: 7px 0;
+}
+
+.cot-footer a:hover {
+  color: #f9a825;
+}
+
+.thanh-toan {
+  border-top: 1px solid #3f7a45;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+.thanh-toan p {
+  margin: 0;
+}
+
+.ban-quyen {
+  background-color: #0e3512;
+  margin: 15px -30px 0 -30px;
+  padding: 14px;
+  font-size: 13px;
 }

@@ -1,0 +1,251 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+}
+
+.taskbar {
+  background-color: #c62828;
+  padding: 15px 30px;
+}
+
+.logo {
+  display: block;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.menu a {
+  display: inline-block;
+  color: white;
+  padding: 6px 12px;
+  margin-right: 10px;
+}
+
+.menu a.active {
+  background-color: #f9a825;
+  color: #333333;
+  border-radius: 4px;
+}
+
+a {
+  color: #c62828;
+}
+
+.menu a {
+  color: white;
+}
+
+.noi-dung {
+  box-sizing: border-box;
+  width: 1000px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px 50px 20px;
+}
+
+.duong-dan {
+  margin: 0 0 20px 0;
+  color: #777777;
+}
+
+.ct-hop {
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 30px;
+}
+
+.ct-anh {
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  width: 46%;
+}
+
+.ct-anh img {
+  display: block;
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  background-color: #eeeeee;
+}
+
+.ct-chu {
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  width: 52%;
+  padding-left: 25px;
+}
+
+.ct-chu h1 {
+  color: #1b5e20;
+  font-size: 30px;
+  margin: 0 0 10px 0;
+}
+
+.ct-gia {
+  color: #c62828;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
+
+.ct-mo-ta {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.ct-bang {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.ct-bang td {
+  border-bottom: 1px solid #eeeeee;
+  padding: 8px 0;
+}
+
+.ct-bang td:first-child {
+  width: 40%;
+  color: #777777;
+}
+
+.ct-nut {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.ct-nut:hover {
+  background-color: #1b5e20;
+}
+
+.nut-quay-lai {
+  display: inline-block;
+  margin-left: 15px;
+}
+
+.tieu-de-nho {
+  color: #1b5e20;
+  margin: 40px 0 15px 0;
+}
+
+.sp-nho {
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  width: 220px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 12px;
+  margin: 0 12px 12px 0;
+  text-align: center;
+}
+
+.sp-nho:hover {
+  border: 1px solid #c62828;
+}
+
+.sp-nho img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  background-color: #eeeeee;
+}
+
+.sp-nho a {
+  color: #333333;
+}
+
+.sp-nho h3 {
+  font-size: 16px;
+  margin: 10px 0 5px 0;
+}
+
+.sp-nho p {
+  color: #c62828;
+  font-weight: bold;
+  margin: 0;
+}
+
+.footer {
+  margin-top: auto;
+  background-color: #14471a;
+  color: #dddddd;
+  text-align: center;
+  padding: 35px 30px 0 30px;
+  border-top: 5px solid #f9a825;
+}
+
+.cot-footer {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  text-align: left;
+  margin: 0 15px 25px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cot-rong {
+  width: 260px;
+}
+
+.cot-footer h3 {
+  color: #f9a825;
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #3f7a45;
+}
+
+.cot-footer p {
+  margin: 6px 0;
+}
+
+.cot-footer b {
+  color: white;
+  font-size: 18px;
+}
+
+.cot-footer a {
+  display: block;
+  color: #dddddd;
+  margin: 7px 0;
+}
+
+.cot-footer a:hover {
+  color: #f9a825;
+}
+
+.thanh-toan {
+  border-top: 1px solid #3f7a45;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+.thanh-toan p {
+  margin: 0;
+}
+
+.ban-quyen {
+  background-color: #0e3512;
+  margin: 15px -30px 0 -30px;
+  padding: 14px;
+  font-size: 13px;
+}

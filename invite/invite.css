@@ -1,99 +1,287 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
 
 a {
-  text-decoration: none;
+    text-decoration: none;
 }
 
 .taskbar {
-  background-color: #c62828;
-  padding: 15px 30px;
+    background-color: #c62828;
+    padding: 15px 30px;
 }
 
 .logo {
-  display: block;
-  color: white;
-  font-size: 22px;
-  font-weight: bold;
-  margin-bottom: 10px;
+    display: block;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
 .menu a {
-  display: inline-block;
-  color: white;
-  padding: 6px 12px;
-  margin-right: 10px;
+    display: inline-block;
+    color: white;
+    padding: 6px 12px;
+    margin-right: 10px;
 }
 
 .menu a.active {
-  background-color: #f9a825;
-  color: #333333;
-  border-radius: 4px;
+    background-color: #f9a825;
+    color: #333333;
+    border-radius: 4px;
 }
 
 .container {
-  padding: 40px 30px 90px 30px;
+    padding: 40px 30px;
 }
 
 .container h1 {
-  color: #1b5e20;
-  margin-bottom: 15px;
+    color: #1b5e20;
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-.footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  box-sizing: border-box;
-  background-color: #1b5e20;
-  color: white;
-  text-align: center;
-  padding: 15px;
+/* Chia 2 cột */
+.noidung {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: auto;
 }
 
-.form-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 65vh;
-  padding-bottom: 90px;
+/* Cột trái */
+.cot-trai {
+    width: 35%;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-sizing: border-box;
 }
 
-.form-box {
-  width: 380px;
-  background-color: white;
-  border: 2px solid #c62828;
-  padding: 30px;
+.cot-trai h2,
+.cot-phai h2 {
+    color: #1b5e20;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
-.form-box h1 {
-  text-align: center;
-  color: #c62828;
+/* Danh sách mẫu thiệp */
+.danh-sach-mau {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mau {
+    display: block;
+    padding: 18px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.mau:hover {
+    opacity: 0.8;
+    transform: scale(1.02);
+}
+
+.nen-do {
+    background-color: #b91c1c;
+}
+
+.nen-vang {
+    background-color: #d6a84b;
+}
+
+.nen-xanh {
+    background-color: #15803d;
+}
+
+.nen-tuyet {
+    background-color: #203b8c;
+}
+
+/* Cột phải */
+.cot-phai {
+    width: 65%;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+
+.cot-phai label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
 }
 
 .o-nhap {
-  display: block;
-  width: 95%;
-  padding: 10px;
-  margin: 5px 0 15px 0;
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
 }
 
-.hang-checkbox {
-  margin-bottom: 15px;
+.o-nhap:focus {
+    outline: none;
+    border-color: #c62828;
 }
 
-.nut {
-  display: block;
-  padding: 12px;
-  background-color: #c62828;
+textarea {
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+.nut-tao {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #b91c1c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nut-tao:hover {
+    background-color: darkred;
+}
+
+/* Thiệp xem trước */
+.cot-phai .thiep {
+    width: 100%;
+    min-height: 300px;
+    box-sizing: border-box;
+    padding: 35px 25px;
+    margin: 20px 0 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.thiep h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.thiep .dong-nho {
+    font-size: 15px;
+}
+
+.thiep .ten-nhan,
+.thiep .ten-gui {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.thiep .noi-dung-thiep {
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+/* Màu từng mẫu thiệp */
+.thiep.mau-do {
+    background-color: #fff0f0;
+    border: 2px dashed #c62828;
+    color: #b91c1c;
+}
+
+.thiep.mau-vang {
+    background-color: #fff5d9;
+    border: 2px dashed #d6a84b;
+    color: #79501b;
+}
+
+.thiep.mau-xanh {
+    background-color: #e8f5e9;
+    border: 2px dashed #15803d;
+    color: #166534;
+}
+
+.thiep.mau-tuyet {
+    background-color: #e8edff;
+    border: 2px dashed #203b8c;
+    color: #203b8c;
+}
+
+
+.footer {
+  margin-top: auto;
+  background-color: #14471a;
+  color: #dddddd;
+  text-align: center;
+  padding: 35px 30px 0 30px;
+  border-top: 5px solid #f9a825;
+}
+
+.cot-footer {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  text-align: left;
+  margin: 0 15px 25px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cot-rong {
+  width: 260px;
+}
+
+.cot-footer h3 {
+  color: #f9a825;
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #3f7a45;
+}
+
+.cot-footer p {
+  margin: 6px 0;
+}
+
+.cot-footer b {
   color: white;
-  text-align: center;
+  font-size: 18px;
 }
 
-.nut:hover {
-  background-color: #1b5e20;
+.cot-footer a {
+  display: block;
+  color: #dddddd;
+  margin: 7px 0;
 }
 
-.chuyen-trang {
-  text-align: center;
-  margin-top: 15px;
+.cot-footer a:hover {
+  color: #f9a825;
+}
+
+.thanh-toan {
+  border-top: 1px solid #3f7a45;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+.thanh-toan p {
+  margin: 0;
+}
+
+.ban-quyen {
+  background-color: #0e3512;
+  margin: 15px -30px 0 -30px;
+  padding: 14px;
+  font-size: 13px;
 }

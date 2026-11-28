@@ -1,3 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
 
 a {
   text-decoration: none;
@@ -11,7 +19,7 @@ a {
 .logo {
   display: block;
   color: white;
-  font-size: 22px;
+  font-size: 24px;
   font-weight: bold;
   margin-bottom: 10px;
 }
@@ -29,94 +37,162 @@ a {
   border-radius: 4px;
 }
 
-.container {
-  padding: 40px 30px 90px 30px;
+.slide-anh {
+
+  height: 300px;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+  box-sizing: border-box;
 }
 
-.container h1 {
+.slide-anh h2 {
+  font-size: 40px;
+  margin: 0 0 10px 0;
+}
+
+.slide-anh p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.slide-1 {
+
+  background-color: #c62828;
+}
+
+.slide-2 {
+  background-color: #1b5e20;
+}
+
+.slide-3 {
+  background-color: #f9a825;
+  color: #333333;
+}
+.noi-dung {
+  box-sizing: border-box;
+  width: 1330px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 30px;
+}
+
+.noi-dung h1 {
   color: #1b5e20;
-  margin-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.san-pham {
+  box-sizing: border-box;
+  display: inline-block;
+  vertical-align: top;
+  width: 285px;
+  background-color: white;
+  border: 1px solid #dddddd;
+  padding: 15px;
+  margin: 10px;
+}
+
+.san-pham:hover {
+  border: 1px solid #c62828;
+}
+
+.anh-sp {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background-color: #eeeeee;
+  margin: 0 0 12px 0;
+}
+
+.san-pham h3 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.price {
+  color: #c62828;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nut-mua {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 10px 35px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.nut-mua:hover {
+  background-color: #1b5e20;
 }
 
 .footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  box-sizing: border-box;
-  background-color: #1b5e20;
+  margin-top: auto;
+  background-color: #14471a;
+  color: #dddddd;
+  text-align: center;
+  padding: 35px 30px 0 30px;
+  border-top: 5px solid #f9a825;
+}
+
+.cot-footer {
+  display: inline-block;
+  vertical-align: top;
+  width: 190px;
+  text-align: left;
+  margin: 0 15px 25px 15px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cot-rong {
+  width: 260px;
+}
+
+.cot-footer h3 {
+  color: #f9a825;
+  font-size: 16px;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #3f7a45;
+}
+
+.cot-footer p {
+  margin: 6px 0;
+}
+
+.cot-footer b {
   color: white;
-  text-align: center;
-  padding: 15px;
+  font-size: 18px;
 }
 
-.form-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 65vh;
-  padding-bottom: 90px;
-}
-
-.form-box {
-  width: 380px;
-  background-color: white;
-  border: 2px solid #c62828;
-  padding: 30px;
-}
-
-.form-box h1 {
-  text-align: center;
-  color: #c62828;
-}
-
-.o-nhap {
+.cot-footer a {
   display: block;
-  width: 95%;
-  padding: 10px;
-  margin: 5px 0 15px 0;
+  color: #dddddd;
+  margin: 7px 0;
 }
 
-.hang-checkbox {
-  margin-bottom: 15px;
+.cot-footer a:hover {
+  color: #f9a825;
 }
 
-.nut {
-  display: block;
-  padding: 12px;
-  background-color: #c62828;
-  color: white;
-  text-align: center;
+.thanh-toan {
+  border-top: 1px solid #3f7a45;
+  padding-top: 15px;
+  font-size: 14px;
 }
 
-.nut:hover {
-  background-color: #1b5e20;
+.thanh-toan p {
+  margin: 0;
 }
 
-.chuyen-trang {
-  text-align: center;
-  margin-top: 15px;
+.ban-quyen {
+  background-color: #0e3512;
+  margin: 15px -30px 0 -30px;
+  padding: 14px;
+  font-size: 13px;
 }
-.grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-.card{
-    position: relative;
-    width: 200px;
-    background-color: white;
-    border: 1px solid white;
-    padding: 15px;
-    text-align: center;
-}
-.product-image{
-    display: block;
-    width: 100%;
-}
-.price{
-    color: #c62828;
-    font-weight: bold;
-    margin: 8px 0;
-}
-
